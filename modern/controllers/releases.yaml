@@ -9,6 +9,22 @@ items:
     description: 'Monthly releases from CloudBees'
     items:
       - kind: managedController
+        displayName: "CloudBees CI - ${v2610}"
+        description: 'Controller running the latest release from CloudBees'
+        name: v2610
+        configuration:
+          kubernetes:
+            domain: releases-v2610
+            image: "CloudBees CI - Managed Controller - ${v2610}"
+            replication:
+              config:
+                maxReplicas: 2
+                replicas: 1
+                targetCPUUtilizationPercentage: 80
+        properties:
+          - configurationAsCode:
+              bundle: main/controller
+      - kind: managedController
         displayName: "CloudBees CI - ${v2609b}"
         description: 'Controller running the latest release from CloudBees'
         name: v2609b
@@ -200,19 +216,3 @@ items:
         properties:
           - configurationAsCode:
               bundle: release-2.516.3/controller
-      - kind: managedController
-        displayName: "CloudBees CI - ${v2510}"
-        description: 'Controller running the October 2025 release from CloudBees'
-        name: v2510
-        configuration:
-          kubernetes:
-            domain: releases-v2510
-            image: "CloudBees CI - Managed Controller - ${v2510}"
-            replication:
-              config:
-                maxReplicas: 2
-                replicas: 1
-                targetCPUUtilizationPercentage: 80
-        properties:
-          - configurationAsCode:
-              bundle: release-2.528.1/controller

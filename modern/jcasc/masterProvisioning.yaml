@@ -1,6 +1,8 @@
 masterProvisioning:
   dockerImageDefinitionConfiguration:
     images:
+    - imageTag: "cloudbees/cloudbees-core-mm:${v2610}"
+      name: "CloudBees CI - Managed Controller - ${v2610}"
     - imageTag: "cloudbees/cloudbees-core-mm:${v2609b}"
       name: "CloudBees CI - Managed Controller - ${v2609b}"
     - imageTag: "cloudbees/cloudbees-core-mm:${v2609a}"
@@ -25,8 +27,6 @@ masterProvisioning:
       name: "CloudBees CI - Managed Controller - ${v2512}"
     - imageTag: "cloudbees/cloudbees-core-mm:${v2511}"
       name: "CloudBees CI - Managed Controller - ${v2511}"
-    - imageTag: "cloudbees/cloudbees-core-mm:${v2510}"
-      name: "CloudBees CI - Managed Controller - ${v2510}"
   kubernetes:
     cpus: "1.5"
     disk: "50"
