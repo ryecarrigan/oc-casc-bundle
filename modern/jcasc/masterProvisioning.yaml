@@ -1,6 +1,8 @@
 masterProvisioning:
   dockerImageDefinitionConfiguration:
     images:
+    - imageTag: "cloudbees/cloudbees-core-mm:${v2611}"
+      name: "CloudBees CI - Managed Controller - ${v2611}"
     - imageTag: "cloudbees/cloudbees-core-mm:${v2610}"
       name: "CloudBees CI - Managed Controller - ${v2610}"
     - imageTag: "cloudbees/cloudbees-core-mm:${v2609b}"
